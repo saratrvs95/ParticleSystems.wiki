@@ -1,3 +1,5 @@
 Welcome to the ParticleSystems wiki!
+
 [LearnOpenGL's code repository](https://github.com/JoeyDeVries/LearnOpenGL), download their solution and follow their setup instructions.
+
 Once the setup is done you can add this project to their solution and launch it in Win32. x64 was not supported by LearnOpenGL repo at the time of building this so i didn't take that into account.
